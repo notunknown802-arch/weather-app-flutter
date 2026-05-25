@@ -10,7 +10,6 @@ Future<void> main() async {
 
   runApp(const WeatherApp());
 }
-
 class WeatherApp extends StatelessWidget {
   const WeatherApp({super.key});
 
